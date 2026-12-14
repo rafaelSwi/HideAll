@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Ukryj wszystkie okna";
+"menu.settings" = "Ustawienia";
+"menu.quit" = "Zakończ";
+
+/* Settings window */
+
+"settings.title" = "Ustawienia HideAll";
+"settings.section.shortcut" = "Skrót klawiszowy";
+"settings.section.icon" = "Ikona na pasku menu";
+"settings.section.hotCorner" = "Aktywny narożnik";
+"settings.section.sound" = "Dźwięk";
+"settings.section.startup" = "Uruchamianie";
+"settings.section.updates" = "Aktualizacje";
+"settings.section.about" = "Informacje";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Skrót klawiszowy";
+"settings.shortcut.record" = "Nagrywanie…";
+"settings.shortcut.recording" = "Naciśnij skrót klawiszowy…";
+"settings.shortcut.clear" = "Wyczyść";
+"settings.shortcut.restore" = "Przywróć domyślny skrót klawiszowy";
+"key.space" = "Spacja";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Ikona";
+"icon.eyeSlash" = "Zamknięte oko";
+"icon.square" = "Kwadrat";
+"icon.squareFill" = "Wypełniony kwadrat";
+"icon.circle" = "Koło";
+"icon.rectangle" = "Prostokąt";
+"icon.window" = "Okno";
+"icon.moon" = "Księżyc";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Włącz aktywny narożnik";
+"settings.hotCorner.corner" = "Narożnik";
+"settings.hotCorner.holdKey" = "Przytrzymaj klawisz";
+"corner.topLeft" = "Lewy górny";
+"corner.topRight" = "Prawy górny";
+"corner.bottomLeft" = "Lewy dolny";
+"corner.bottomRight" = "Prawy dolny";
+"modifier.noKey" = "Bez klawisza (tylko ruch kursora)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Dźwięk podczas ukrywania";
+"settings.sound.preview" = "Odsłuchaj";
+"sound.off" = "Wyłączony";
+"sound.pop" = "Pstryk";
+"sound.tink" = "Brzęk";
+"sound.ping" = "Ping";
+"sound.bottle" = "Butelka";
+"sound.morse" = "Kod Morse'a";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Uruchamiaj razem z macOS";
+"settings.startup.requiresApproval" = "Aby zakończyć konfigurację, zezwól aplikacji HideAll w Ustawienia systemowe > Ogólne > Elementy logowania.";
+"settings.startup.openLoginItems" = "Otwórz elementy logowania";
+"settings.startup.error" = "Nie udało się zmienić ustawień logowania.";
+
+/* Updates */
+
+"settings.updates.check" = "Sprawdź aktualizacje";
+"settings.updates.checking" = "Sprawdzanie…";
+"settings.updates.upToDate" = "Masz najnowszą wersję.";
+"settings.updates.available" = "Dostępna jest wersja %@.";
+"settings.updates.openPage" = "Otwórz stronę wydania";
+"settings.updates.noReleases" = "Nie opublikowano jeszcze żadnej wersji.";
+"settings.updates.failed" = "Nie udało się sprawdzić aktualizacji. Sprawdź połączenie z internetem.";
+
+/* About */
+
+"settings.about.version" = "Wersja %@ (kompilacja %@)";

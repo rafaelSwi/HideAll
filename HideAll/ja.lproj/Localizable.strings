@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "すべてを隠す";
+
+"menu.settings" = "設定";
+
+"menu.quit" = "終了";
+
+/* Settings window */
+
+"settings.title" = "HideAllの設定";
+
+"settings.section.shortcut" = "キーボードショートカット";
+
+"settings.section.icon" = "メニューバーアイコン";
+
+"settings.section.hotCorner" = "ホットコーナー";
+
+"settings.section.sound" = "サウンド";
+
+"settings.section.startup" = "起動";
+
+"settings.section.updates" = "アップデート";
+
+"settings.section.about" = "このアプリについて";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "ショートカット";
+
+"settings.shortcut.record" = "記録中…";
+
+"settings.shortcut.recording" = "ショートカットを押してください…";
+
+"settings.shortcut.clear" = "クリア";
+
+"settings.shortcut.restore" = "デフォルトのショートカットに戻す";
+
+"key.space" = "スペース";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "アイコン";
+
+"icon.eyeSlash" = "目を閉じる";
+
+"icon.square" = "四角形";
+
+"icon.squareFill" = "塗りつぶされた四角形";
+
+"icon.circle" = "円";
+
+"icon.rectangle" = "長方形";
+
+"icon.window" = "ウィンドウ";
+
+"icon.moon" = "月";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "ホットコーナーを有効にする";
+
+"settings.hotCorner.corner" = "コーナー";
+
+"settings.hotCorner.holdKey" = "キーを押し続ける";
+
+"corner.topLeft" = "左上";
+
+"corner.topRight" = "右上";
+
+"corner.bottomLeft" = "左下";
+
+"corner.bottomRight" = "右下";
+
+"modifier.noKey" = "キーなし（カーソルを移動するだけ）";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "非表示時のサウンド";
+
+"settings.sound.preview" = "試聴";
+
+"sound.off" = "オフ";
+
+"sound.pop" = "ポップ";
+
+"sound.tink" = "チリン";
+
+"sound.ping" = "ピン";
+
+"sound.bottle" = "ボトル";
+
+"sound.morse" = "モールス信号";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "ログイン時に起動";
+
+"settings.startup.requiresApproval" = "有効化を完了するには、システム設定 > 一般 > ログイン項目でHideAllを許可してください。";
+
+"settings.startup.openLoginItems" = "ログイン項目を開く";
+
+"settings.startup.error" = "ログイン時の起動設定を変更できませんでした。";
+
+/* Updates */
+
+"settings.updates.check" = "アップデートを確認";
+
+"settings.updates.checking" = "確認中…";
+
+"settings.updates.upToDate" = "最新バージョンを使用しています。";
+
+"settings.updates.available" = "バージョン%@が利用可能です。";
+
+"settings.updates.openPage" = "リリースページを開く";
+
+"settings.updates.noReleases" = "まだリリースは公開されていません。";
+
+"settings.updates.failed" = "アップデートを確認できませんでした。接続を確認してください。";
+
+/* About */
+
+"settings.about.version" = "バージョン%@（ビルド%@）";
+```

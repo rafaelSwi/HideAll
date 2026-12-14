@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Ocultar todo";
+
+"menu.settings" = "Ajustes";
+
+"menu.quit" = "Salir";
+
+/* Settings window */
+
+"settings.title" = "Ajustes de HideAll";
+
+"settings.section.shortcut" = "Atajo de teclado";
+
+"settings.section.icon" = "Icono de la barra de menús";
+
+"settings.section.hotCorner" = "Esquina activa";
+
+"settings.section.sound" = "Sonido";
+
+"settings.section.startup" = "Inicio";
+
+"settings.section.updates" = "Actualizaciones";
+
+"settings.section.about" = "Acerca de";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Atajo";
+
+"settings.shortcut.record" = "Grabando…";
+
+"settings.shortcut.recording" = "Pulsa un atajo…";
+
+"settings.shortcut.clear" = "Borrar";
+
+"settings.shortcut.restore" = "Restaurar atajo predeterminado";
+
+"key.space" = "Espacio";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Icono";
+
+"icon.eyeSlash" = "Ojo tachado";
+
+"icon.square" = "Cuadrado";
+
+"icon.squareFill" = "Cuadrado relleno";
+
+"icon.circle" = "Círculo";
+
+"icon.rectangle" = "Rectángulo";
+
+"icon.window" = "Ventana";
+
+"icon.moon" = "Luna";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Activar esquina activa";
+
+"settings.hotCorner.corner" = "Esquina";
+
+"settings.hotCorner.holdKey" = "Mantener pulsada la tecla";
+
+"corner.topLeft" = "Superior izquierda";
+
+"corner.topRight" = "Superior derecha";
+
+"corner.bottomLeft" = "Inferior izquierda";
+
+"corner.bottomRight" = "Inferior derecha";
+
+"modifier.noKey" = "Ninguna tecla (solo mover el cursor)";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Sonido al ocultar";
+
+"settings.sound.preview" = "Escuchar";
+
+"sound.off" = "Desactivado";
+
+"sound.pop" = "Chasquido";
+
+"sound.tink" = "Tintineo";
+
+"sound.ping" = "Ping";
+
+"sound.bottle" = "Botella";
+
+"sound.morse" = "Código Morse";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Iniciar al iniciar sesión";
+
+"settings.startup.requiresApproval" = "Para completar la activación, permite HideAll en Ajustes del Sistema > General > Ítems de inicio de sesión.";
+
+"settings.startup.openLoginItems" = "Abrir Ítems de inicio de sesión";
+
+"settings.startup.error" = "No se pudo cambiar la configuración de inicio de sesión.";
+
+/* Updates */
+
+"settings.updates.check" = "Buscar actualizaciones";
+
+"settings.updates.checking" = "Buscando…";
+
+"settings.updates.upToDate" = "Tienes instalada la versión más reciente.";
+
+"settings.updates.available" = "La versión %@ está disponible.";
+
+"settings.updates.openPage" = "Abrir página de la versión";
+
+"settings.updates.noReleases" = "Todavía no se ha publicado ninguna versión.";
+
+"settings.updates.failed" = "No se pudieron buscar actualizaciones. Comprueba tu conexión.";
+
+/* About */
+
+"settings.about.version" = "Versión %@ (compilación %@)";
+```

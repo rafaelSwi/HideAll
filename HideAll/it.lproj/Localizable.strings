@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Nascondi tutto";
+
+"menu.settings" = "Impostazioni";
+
+"menu.quit" = "Esci";
+
+/* Settings window */
+
+"settings.title" = "Impostazioni di HideAll";
+
+"settings.section.shortcut" = "Scorciatoia da tastiera";
+
+"settings.section.icon" = "Icona della barra dei menu";
+
+"settings.section.hotCorner" = "Angolo attivo";
+
+"settings.section.sound" = "Suono";
+
+"settings.section.startup" = "Avvio";
+
+"settings.section.updates" = "Aggiornamenti";
+
+"settings.section.about" = "Informazioni";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Scorciatoia";
+
+"settings.shortcut.record" = "Registrazione…";
+
+"settings.shortcut.recording" = "Premi una scorciatoia…";
+
+"settings.shortcut.clear" = "Cancella";
+
+"settings.shortcut.restore" = "Ripristina scorciatoia predefinita";
+
+"key.space" = "Spazio";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Icona";
+
+"icon.eyeSlash" = "Occhio barrato";
+
+"icon.square" = "Quadrato";
+
+"icon.squareFill" = "Quadrato pieno";
+
+"icon.circle" = "Cerchio";
+
+"icon.rectangle" = "Rettangolo";
+
+"icon.window" = "Finestra";
+
+"icon.moon" = "Luna";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Abilita angolo attivo";
+
+"settings.hotCorner.corner" = "Angolo";
+
+"settings.hotCorner.holdKey" = "Tieni premuto il tasto";
+
+"corner.topLeft" = "In alto a sinistra";
+
+"corner.topRight" = "In alto a destra";
+
+"corner.bottomLeft" = "In basso a sinistra";
+
+"corner.bottomRight" = "In basso a destra";
+
+"modifier.noKey" = "Nessun tasto (solo movimento del cursore)";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Suono durante l'occultamento";
+
+"settings.sound.preview" = "Ascolta";
+
+"sound.off" = "Disattivato";
+
+"sound.pop" = "Scoppiettio";
+
+"sound.tink" = "Tintinnio";
+
+"sound.ping" = "Ping";
+
+"sound.bottle" = "Bottiglia";
+
+"sound.morse" = "Codice Morse";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Avvia al login";
+
+"settings.startup.requiresApproval" = "Per completare l'attivazione, consenti HideAll in Impostazioni di Sistema > Generali > Elementi login.";
+
+"settings.startup.openLoginItems" = "Apri Elementi login";
+
+"settings.startup.error" = "Impossibile modificare l'impostazione di avvio al login.";
+
+/* Updates */
+
+"settings.updates.check" = "Verifica aggiornamenti";
+
+"settings.updates.checking" = "Verifica in corso…";
+
+"settings.updates.upToDate" = "Stai utilizzando la versione più recente.";
+
+"settings.updates.available" = "La versione %@ è disponibile.";
+
+"settings.updates.openPage" = "Apri la pagina della versione";
+
+"settings.updates.noReleases" = "Non è ancora stata pubblicata alcuna versione.";
+
+"settings.updates.failed" = "Impossibile verificare gli aggiornamenti. Controlla la connessione.";
+
+/* About */
+
+"settings.about.version" = "Versione %@ (build %@)";
+```

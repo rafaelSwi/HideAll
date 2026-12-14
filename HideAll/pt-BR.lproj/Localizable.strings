@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Ocultar Tudo";
+"menu.settings" = "Ajustes";
+"menu.quit" = "Sair";
+
+/* Settings window */
+
+"settings.title" = "Ajustes do HideAll";
+"settings.section.shortcut" = "Atalho de Teclado";
+"settings.section.icon" = "Ícone da Barra de Menus";
+"settings.section.hotCorner" = "Canto Ativo (Hot Corner)";
+"settings.section.sound" = "Som";
+"settings.section.startup" = "Inicialização";
+"settings.section.updates" = "Atualizações";
+"settings.section.about" = "Sobre";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Atalho";
+"settings.shortcut.record" = "Gravando…";
+"settings.shortcut.recording" = "Pressione um atalho…";
+"settings.shortcut.clear" = "Limpar";
+"settings.shortcut.restore" = "Restaurar Atalho Padrão";
+"key.space" = "Espaço";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Ícone";
+"icon.eyeSlash" = "Olho";
+"icon.square" = "Quadrado";
+"icon.squareFill" = "Quadrado cheio";
+"icon.circle" = "Círculo";
+"icon.rectangle" = "Retângulo";
+"icon.window" = "Janela";
+"icon.moon" = "Lua";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Ativar canto ativo";
+"settings.hotCorner.corner" = "Canto";
+"settings.hotCorner.holdKey" = "Manter tecla pressionada";
+"corner.topLeft" = "Superior Esquerdo";
+"corner.topRight" = "Superior Direito";
+"corner.bottomLeft" = "Inferior Esquerdo";
+"corner.bottomRight" = "Inferior Direito";
+"modifier.noKey" = "Nenhuma tecla (apenas mover o cursor)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Som ao ocultar";
+"settings.sound.preview" = "Escutar";
+"sound.off" = "Desativado";
+"sound.pop" = "Estalo";
+"sound.tink" = "Tilintar";
+"sound.ping" = "Ping";
+"sound.bottle" = "Garrafa";
+"sound.morse" = "Código";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Iniciar junto com o macOS";
+"settings.startup.requiresApproval" = "Para concluir a ativação, permita o HideAll em Ajustes do Sistema > Geral > Itens de Início de Sessão.";
+"settings.startup.openLoginItems" = "Abrir Itens de Início de Sessão";
+"settings.startup.error" = "Não foi possível alterar a configuração de início de sessão.";
+
+/* Updates */
+
+"settings.updates.check" = "Buscar Atualizações";
+"settings.updates.checking" = "Verificando…";
+"settings.updates.upToDate" = "Você está usando a versão mais recente.";
+"settings.updates.available" = "A versão %@ está disponível.";
+"settings.updates.openPage" = "Abrir Página da Versão";
+"settings.updates.noReleases" = "Nenhuma versão foi publicada ainda.";
+"settings.updates.failed" = "Não foi possível buscar atualizações. Verifique sua conexão.";
+
+/* About */
+
+"settings.about.version" = "Versão %@ (compilação %@)";

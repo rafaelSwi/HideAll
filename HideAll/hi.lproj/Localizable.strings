@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "सब कुछ छिपाएँ";
+
+"menu.settings" = "सेटिंग्स";
+
+"menu.quit" = "बंद करें";
+
+/* Settings window */
+
+"settings.title" = "HideAll सेटिंग्स";
+
+"settings.section.shortcut" = "कीबोर्ड शॉर्टकट";
+
+"settings.section.icon" = "मेनू बार आइकन";
+
+"settings.section.hotCorner" = "हॉट कॉर्नर";
+
+"settings.section.sound" = "ध्वनि";
+
+"settings.section.startup" = "स्टार्टअप";
+
+"settings.section.updates" = "अपडेट";
+
+"settings.section.about" = "परिचय";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "शॉर्टकट";
+
+"settings.shortcut.record" = "रिकॉर्ड हो रहा है…";
+
+"settings.shortcut.recording" = "कोई शॉर्टकट दबाएँ…";
+
+"settings.shortcut.clear" = "हटाएँ";
+
+"settings.shortcut.restore" = "डिफ़ॉल्ट शॉर्टकट बहाल करें";
+
+"key.space" = "स्पेस";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "आइकन";
+
+"icon.eyeSlash" = "बंद आँख";
+
+"icon.square" = "वर्ग";
+
+"icon.squareFill" = "भरा हुआ वर्ग";
+
+"icon.circle" = "वृत्त";
+
+"icon.rectangle" = "आयत";
+
+"icon.window" = "विंडो";
+
+"icon.moon" = "चंद्रमा";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "हॉट कॉर्नर सक्षम करें";
+
+"settings.hotCorner.corner" = "कोना";
+
+"settings.hotCorner.holdKey" = "कुंजी दबाए रखें";
+
+"corner.topLeft" = "ऊपर बायाँ";
+
+"corner.topRight" = "ऊपर दायाँ";
+
+"corner.bottomLeft" = "नीचे बायाँ";
+
+"corner.bottomRight" = "नीचे दायाँ";
+
+"modifier.noKey" = "कोई कुंजी नहीं (सिर्फ़ कर्सर ले जाएँ)";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "छिपाते समय ध्वनि";
+
+"settings.sound.preview" = "सुनें";
+
+"sound.off" = "बंद";
+
+"sound.pop" = "पॉप";
+
+"sound.tink" = "टनटनाहट";
+
+"sound.ping" = "पिंग";
+
+"sound.bottle" = "बोतल";
+
+"sound.morse" = "मोर्स कोड";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "लॉगिन पर शुरू करें";
+
+"settings.startup.requiresApproval" = "सक्रियण पूरा करने के लिए, सिस्टम सेटिंग्स > सामान्य > लॉगिन आइटम में HideAll को अनुमति दें।";
+
+"settings.startup.openLoginItems" = "लॉगिन आइटम खोलें";
+
+"settings.startup.error" = "लॉगिन पर शुरू होने की सेटिंग बदल नहीं सके।";
+
+/* Updates */
+
+"settings.updates.check" = "अपडेट जाँचें";
+
+"settings.updates.checking" = "जाँच हो रही है…";
+
+"settings.updates.upToDate" = "आप नवीनतम संस्करण का उपयोग कर रहे हैं।";
+
+"settings.updates.available" = "संस्करण %@ उपलब्ध है।";
+
+"settings.updates.openPage" = "रिलीज़ पेज खोलें";
+
+"settings.updates.noReleases" = "अभी तक कोई रिलीज़ प्रकाशित नहीं हुई है।";
+
+"settings.updates.failed" = "अपडेट जाँचना संभव नहीं हुआ। अपना कनेक्शन जाँचें।";
+
+/* About */
+
+"settings.about.version" = "संस्करण %@ (बिल्ड %@)";
+```

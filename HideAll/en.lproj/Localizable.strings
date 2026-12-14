@@ -1,0 +1,78 @@
+/* App */
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+"menu.hideAll" = "Hide All Windows";
+"menu.settings" = "Settings";
+"menu.quit" = "Quit";
+
+/* Settings window */
+"settings.title" = "HideAll Settings";
+
+"settings.section.shortcut" = "Keyboard Shortcut";
+"settings.section.icon" = "Menu Bar Icon";
+"settings.section.hotCorner" = "Hot Corner";
+"settings.section.sound" = "Sound";
+"settings.section.startup" = "Startup";
+"settings.section.updates" = "Updates";
+"settings.section.about" = "About";
+
+/* Keyboard shortcut */
+"settings.shortcut.label" = "Global shortcut";
+"settings.shortcut.record" = "Record…";
+"settings.shortcut.recording" = "Press a shortcut…";
+"settings.shortcut.clear" = "Clear";
+"settings.shortcut.restore" = "Restore Default Shortcut";
+"key.space" = "Space";
+
+/* Menu bar icon */
+"settings.icon.label" = "Icon";
+"icon.eyeSlash" = "Closed Eye";
+"icon.square" = "Square";
+"icon.squareFill" = "Filled Square";
+"icon.circle" = "Circle";
+"icon.rectangle" = "Rectangle";
+"icon.window" = "Window";
+"icon.moon" = "Moon";
+
+/* Hot corner */
+"settings.hotCorner.enable" = "Enable hot corner";
+"settings.hotCorner.corner" = "Corner";
+"settings.hotCorner.holdKey" = "Hold key";
+"corner.topLeft" = "Top Left";
+"corner.topRight" = "Top Right";
+"corner.bottomLeft" = "Bottom Left";
+"corner.bottomRight" = "Bottom Right";
+"modifier.noKey" = "No key (just hover)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+"settings.sound.label" = "Sound when hiding";
+"settings.sound.preview" = "Preview";
+"sound.off" = "Off";
+"sound.pop" = "Pop";
+"sound.tink" = "Tink";
+"sound.ping" = "Ping";
+"sound.bottle" = "Bottle";
+"sound.morse" = "Morse";
+
+/* Startup */
+"settings.startup.openAtLogin" = "Open at login";
+"settings.startup.requiresApproval" = "Allow HideAll in System Settings > General > Login Items to finish enabling this.";
+"settings.startup.openLoginItems" = "Open Login Items";
+"settings.startup.error" = "Could not change the login setting.";
+
+/* Updates */
+"settings.updates.check" = "Check for Updates";
+"settings.updates.checking" = "Checking…";
+"settings.updates.upToDate" = "You have the latest version.";
+"settings.updates.available" = "Version %@ is available.";
+"settings.updates.openPage" = "Open Release Page";
+"settings.updates.noReleases" = "No releases have been published yet.";
+"settings.updates.failed" = "Could not check for updates. Check your connection.";
+
+/* About */
+"settings.about.version" = "Version %@ (build %@)";

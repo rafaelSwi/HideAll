@@ -9,40 +9,23 @@ enum HotCornerPosition: String, CaseIterable, Identifiable {
     case topLeft, topRight, bottomLeft, bottomRight
 
     var id: String { rawValue }
-
-    var title: String {
-        switch self {
-        case .topLeft: "Top Left"
-        case .topRight: "Top Right"
-        case .bottomLeft: "Bottom Left"
-        case .bottomRight: "Bottom Right"
-        }
-    }
+    var titleKey: String { "corner.\(rawValue)" }
 }
 
 enum HotCornerModifier: String, CaseIterable, Identifiable {
     case noKey, shift, control, option, command
 
     var id: String { rawValue }
-
-    var title: String {
-        switch self {
-        case .noKey: "No key (just hover)"
-        case .shift: "Shift ⇧"
-        case .control: "Control ⌃"
-        case .option: "Option ⌥"
-        case .command: "Command ⌘"
-        }
-    }
+    var titleKey: String { "modifier.\(rawValue)" }
 
     /// The modifier that must be held, or nil when no key is required.
     var flags: NSEvent.ModifierFlags? {
         switch self {
-        case .noKey: nil
-        case .shift: NSEvent.ModifierFlags.shift
-        case .control: NSEvent.ModifierFlags.control
-        case .option: NSEvent.ModifierFlags.option
-        case .command: NSEvent.ModifierFlags.command
+        case .noKey: return nil
+        case .shift: return .shift
+        case .control: return .control
+        case .option: return .option
+        case .command: return .command
         }
     }
 }
@@ -55,6 +38,8 @@ final class Preferences: ObservableObject {
         static let hotCornerEnabled = "hotCornerEnabled"
         static let hotCornerPosition = "hotCornerPosition"
         static let hotCornerModifier = "hotCornerModifier"
+        static let menuBarIcon = "menuBarIcon"
+        static let hideSound = "hideSound"
     }
 
     private let defaults = UserDefaults.standard
@@ -90,6 +75,20 @@ final class Preferences: ObservableObject {
         }
     }
 
+    @Published var menuBarIcon: MenuBarIconStyle {
+        didSet {
+            defaults.set(menuBarIcon.rawValue, forKey: Key.menuBarIcon)
+            changed()
+        }
+    }
+
+    @Published var hideSound: HideSound {
+        didSet {
+            defaults.set(hideSound.rawValue, forKey: Key.hideSound)
+            changed()
+        }
+    }
+
     private init() {
         if let data = defaults.data(forKey: Key.shortcut) {
             if data.isEmpty {
@@ -104,6 +103,8 @@ final class Preferences: ObservableObject {
         hotCornerEnabled = defaults.bool(forKey: Key.hotCornerEnabled)
         hotCornerPosition = HotCornerPosition(rawValue: defaults.string(forKey: Key.hotCornerPosition) ?? "") ?? .bottomRight
         hotCornerModifier = HotCornerModifier(rawValue: defaults.string(forKey: Key.hotCornerModifier) ?? "") ?? .noKey
+        menuBarIcon = MenuBarIconStyle(rawValue: defaults.string(forKey: Key.menuBarIcon) ?? "") ?? .eyeSlash
+        hideSound = HideSound(rawValue: defaults.string(forKey: Key.hideSound) ?? "") ?? .off
     }
 
     private func changed() {

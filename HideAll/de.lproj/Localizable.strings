@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Alle Fenster ausblenden";
+"menu.settings" = "Einstellungen";
+"menu.quit" = "Beenden";
+
+/* Settings window */
+
+"settings.title" = "HideAll-Einstellungen";
+"settings.section.shortcut" = "Tastenkombination";
+"settings.section.icon" = "Menüleistensymbol";
+"settings.section.hotCorner" = "Aktive Ecke";
+"settings.section.sound" = "Ton";
+"settings.section.startup" = "Systemstart";
+"settings.section.updates" = "Updates";
+"settings.section.about" = "Über";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Tastenkombination";
+"settings.shortcut.record" = "Aufzeichnen…";
+"settings.shortcut.recording" = "Tastenkombination drücken…";
+"settings.shortcut.clear" = "Löschen";
+"settings.shortcut.restore" = "Standard-Tastenkombination wiederherstellen";
+"key.space" = "Leertaste";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Symbol";
+"icon.eyeSlash" = "Geschlossenes Auge";
+"icon.square" = "Quadrat";
+"icon.squareFill" = "Ausgefülltes Quadrat";
+"icon.circle" = "Kreis";
+"icon.rectangle" = "Rechteck";
+"icon.window" = "Fenster";
+"icon.moon" = "Mond";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Aktive Ecke aktivieren";
+"settings.hotCorner.corner" = "Ecke";
+"settings.hotCorner.holdKey" = "Taste gedrückt halten";
+"corner.topLeft" = "Oben links";
+"corner.topRight" = "Oben rechts";
+"corner.bottomLeft" = "Unten links";
+"corner.bottomRight" = "Unten rechts";
+"modifier.noKey" = "Keine Taste (nur Mauszeiger bewegen)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Ton beim Ausblenden";
+"settings.sound.preview" = "Anhören";
+"sound.off" = "Aus";
+"sound.pop" = "Plopp";
+"sound.tink" = "Klingeln";
+"sound.ping" = "Ping";
+"sound.bottle" = "Flasche";
+"sound.morse" = "Morsecode";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Beim Anmelden starten";
+"settings.startup.requiresApproval" = "Um die Aktivierung abzuschließen, erlaube HideAll unter Systemeinstellungen > Allgemein > Anmeldeobjekte.";
+"settings.startup.openLoginItems" = "Anmeldeobjekte öffnen";
+"settings.startup.error" = "Die Anmeldeeinstellung konnte nicht geändert werden.";
+
+/* Updates */
+
+"settings.updates.check" = "Nach Updates suchen";
+"settings.updates.checking" = "Suche…";
+"settings.updates.upToDate" = "Du verwendest die neueste Version.";
+"settings.updates.available" = "Version %@ ist verfügbar.";
+"settings.updates.openPage" = "Veröffentlichungsseite öffnen";
+"settings.updates.noReleases" = "Es wurden noch keine Versionen veröffentlicht.";
+"settings.updates.failed" = "Updates konnten nicht gesucht werden. Überprüfe deine Internetverbindung.";
+
+/* About */
+
+"settings.about.version" = "Version %@ (Build %@)";

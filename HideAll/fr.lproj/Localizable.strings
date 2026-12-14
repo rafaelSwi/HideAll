@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Masquer toutes les fenêtres";
+"menu.settings" = "Réglages";
+"menu.quit" = "Quitter";
+
+/* Settings window */
+
+"settings.title" = "Réglages de HideAll";
+"settings.section.shortcut" = "Raccourci clavier";
+"settings.section.icon" = "Icône de la barre des menus";
+"settings.section.hotCorner" = "Coin actif";
+"settings.section.sound" = "Son";
+"settings.section.startup" = "Démarrage";
+"settings.section.updates" = "Mises à jour";
+"settings.section.about" = "À propos";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Raccourci clavier";
+"settings.shortcut.record" = "Enregistrement…";
+"settings.shortcut.recording" = "Appuyez sur un raccourci…";
+"settings.shortcut.clear" = "Effacer";
+"settings.shortcut.restore" = "Rétablir le raccourci par défaut";
+"key.space" = "Espace";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Icône";
+"icon.eyeSlash" = "Œil fermé";
+"icon.square" = "Carré";
+"icon.squareFill" = "Carré plein";
+"icon.circle" = "Cercle";
+"icon.rectangle" = "Rectangle";
+"icon.window" = "Fenêtre";
+"icon.moon" = "Lune";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Activer le coin actif";
+"settings.hotCorner.corner" = "Coin";
+"settings.hotCorner.holdKey" = "Maintenir la touche";
+"corner.topLeft" = "En haut à gauche";
+"corner.topRight" = "En haut à droite";
+"corner.bottomLeft" = "En bas à gauche";
+"corner.bottomRight" = "En bas à droite";
+"modifier.noKey" = "Aucune touche (déplacer simplement le curseur)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Son lors du masquage";
+"settings.sound.preview" = "Écouter";
+"sound.off" = "Désactivé";
+"sound.pop" = "Pop";
+"sound.tink" = "Tintement";
+"sound.ping" = "Ping";
+"sound.bottle" = "Bouteille";
+"sound.morse" = "Code Morse";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Lancer à l’ouverture de session";
+"settings.startup.requiresApproval" = "Pour terminer l’activation, autorisez HideAll dans Réglages Système > Général > Ouverture.";
+"settings.startup.openLoginItems" = "Ouvrir les éléments d’ouverture";
+"settings.startup.error" = "Impossible de modifier le réglage d’ouverture de session.";
+
+/* Updates */
+
+"settings.updates.check" = "Rechercher des mises à jour";
+"settings.updates.checking" = "Recherche…";
+"settings.updates.upToDate" = "Vous utilisez la dernière version.";
+"settings.updates.available" = "La version %@ est disponible.";
+"settings.updates.openPage" = "Ouvrir la page de la version";
+"settings.updates.noReleases" = "Aucune version n’a encore été publiée.";
+"settings.updates.failed" = "Impossible de rechercher des mises à jour. Vérifiez votre connexion Internet.";
+
+/* About */
+
+"settings.about.version" = "Version %@ (build %@)";

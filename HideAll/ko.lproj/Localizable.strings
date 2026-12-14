@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "모두 숨기기";
+
+"menu.settings" = "설정";
+
+"menu.quit" = "종료";
+
+/* Settings window */
+
+"settings.title" = "HideAll 설정";
+
+"settings.section.shortcut" = "키보드 단축키";
+
+"settings.section.icon" = "메뉴 막대 아이콘";
+
+"settings.section.hotCorner" = "핫 코너";
+
+"settings.section.sound" = "사운드";
+
+"settings.section.startup" = "시작";
+
+"settings.section.updates" = "업데이트";
+
+"settings.section.about" = "정보";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "단축키";
+
+"settings.shortcut.record" = "기록 중…";
+
+"settings.shortcut.recording" = "단축키를 누르세요…";
+
+"settings.shortcut.clear" = "지우기";
+
+"settings.shortcut.restore" = "기본 단축키 복원";
+
+"key.space" = "스페이스";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "아이콘";
+
+"icon.eyeSlash" = "눈 감기";
+
+"icon.square" = "정사각형";
+
+"icon.squareFill" = "채워진 정사각형";
+
+"icon.circle" = "원";
+
+"icon.rectangle" = "직사각형";
+
+"icon.window" = "윈도우";
+
+"icon.moon" = "달";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "핫 코너 활성화";
+
+"settings.hotCorner.corner" = "모서리";
+
+"settings.hotCorner.holdKey" = "키를 누른 상태로 유지";
+
+"corner.topLeft" = "왼쪽 위";
+
+"corner.topRight" = "오른쪽 위";
+
+"corner.bottomLeft" = "왼쪽 아래";
+
+"corner.bottomRight" = "오른쪽 아래";
+
+"modifier.noKey" = "키 없음 (커서만 이동)";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "숨길 때 재생할 사운드";
+
+"settings.sound.preview" = "미리 듣기";
+
+"sound.off" = "끔";
+
+"sound.pop" = "팝";
+
+"sound.tink" = "딸랑";
+
+"sound.ping" = "핑";
+
+"sound.bottle" = "병";
+
+"sound.morse" = "모스 부호";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "로그인 시 실행";
+
+"settings.startup.requiresApproval" = "활성화를 완료하려면 시스템 설정 > 일반 > 로그인 항목에서 HideAll을 허용하세요.";
+
+"settings.startup.openLoginItems" = "로그인 항목 열기";
+
+"settings.startup.error" = "로그인 시 실행 설정을 변경할 수 없습니다.";
+
+/* Updates */
+
+"settings.updates.check" = "업데이트 확인";
+
+"settings.updates.checking" = "확인 중…";
+
+"settings.updates.upToDate" = "최신 버전을 사용 중입니다.";
+
+"settings.updates.available" = "버전 %@을(를) 사용할 수 있습니다.";
+
+"settings.updates.openPage" = "릴리스 페이지 열기";
+
+"settings.updates.noReleases" = "아직 공개된 릴리스가 없습니다.";
+
+"settings.updates.failed" = "업데이트를 확인할 수 없습니다. 연결 상태를 확인하세요.";
+
+/* About */
+
+"settings.about.version" = "버전 %@ (빌드 %@)";
+```

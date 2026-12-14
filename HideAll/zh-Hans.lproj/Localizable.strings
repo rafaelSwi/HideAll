@@ -1,0 +1,136 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "隐藏全部";
+
+"menu.settings" = "设置";
+
+"menu.quit" = "退出";
+
+/* Settings window */
+
+"settings.title" = "HideAll 设置";
+
+"settings.section.shortcut" = "键盘快捷键";
+
+"settings.section.icon" = "菜单栏图标";
+
+"settings.section.hotCorner" = "触发角";
+
+"settings.section.sound" = "声音";
+
+"settings.section.startup" = "启动";
+
+"settings.section.updates" = "更新";
+
+"settings.section.about" = "关于";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "快捷键";
+
+"settings.shortcut.record" = "正在录制…";
+
+"settings.shortcut.recording" = "请按下快捷键…";
+
+"settings.shortcut.clear" = "清除";
+
+"settings.shortcut.restore" = "恢复默认快捷键";
+
+"key.space" = "空格";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "图标";
+
+"icon.eyeSlash" = "闭眼";
+
+"icon.square" = "正方形";
+
+"icon.squareFill" = "实心正方形";
+
+"icon.circle" = "圆形";
+
+"icon.rectangle" = "矩形";
+
+"icon.window" = "窗口";
+
+"icon.moon" = "月亮";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "启用触发角";
+
+"settings.hotCorner.corner" = "角落";
+
+"settings.hotCorner.holdKey" = "按住按键";
+
+"corner.topLeft" = "左上角";
+
+"corner.topRight" = "右上角";
+
+"corner.bottomLeft" = "左下角";
+
+"corner.bottomRight" = "右下角";
+
+"modifier.noKey" = "无按键（仅移动光标）";
+
+"modifier.shift" = "Shift ⇧";
+
+"modifier.control" = "Control ⌃";
+
+"modifier.option" = "Option ⌥";
+
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "隐藏时播放声音";
+
+"settings.sound.preview" = "试听";
+
+"sound.off" = "关闭";
+
+"sound.pop" = "弹响";
+
+"sound.tink" = "叮当声";
+
+"sound.ping" = "Ping";
+
+"sound.bottle" = "瓶子";
+
+"sound.morse" = "摩斯电码";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "登录时启动";
+
+"settings.startup.requiresApproval" = "要完成启用，请前往“系统设置”>“通用”>“登录项”，允许 HideAll。";
+
+"settings.startup.openLoginItems" = "打开登录项";
+
+"settings.startup.error" = "无法更改登录启动设置。";
+
+/* Updates */
+
+"settings.updates.check" = "检查更新";
+
+"settings.updates.checking" = "正在检查…";
+
+"settings.updates.upToDate" = "你正在使用最新版本。";
+
+"settings.updates.available" = "版本 %@ 已推出。";
+
+"settings.updates.openPage" = "打开版本发布页面";
+
+"settings.updates.noReleases" = "尚未发布任何版本。";
+
+"settings.updates.failed" = "无法检查更新。请检查网络连接。";
+
+/* About */
+
+"settings.about.version" = "版本 %@（构建版本 %@）";
+```

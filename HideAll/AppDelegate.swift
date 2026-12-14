@@ -30,10 +30,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func setupStatusItem() {
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        item.button?.image = NSImage(systemSymbolName: "eye.slash", accessibilityDescription: "HideAll")
         item.button?.target = self
         item.button?.action = #selector(statusItemClicked(_:))
         item.button?.sendAction(on: [.leftMouseUp, .rightMouseUp])
+        item.button?.toolTip = L("app.tooltip")
         statusItem = item
     }
 
@@ -51,13 +51,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func makeMenu() -> NSMenu {
         let menu = NSMenu()
 
-        let hideItem = NSMenuItem(title: "Hide All Windows", action: #selector(hideAllFromMenu), keyEquivalent: "")
+        let hideItem = NSMenuItem(title: L("menu.hideAll"), action: #selector(hideAllFromMenu), keyEquivalent: "")
         hideItem.target = self
 
-        let settingsItem = NSMenuItem(title: "Settings", action: #selector(openSettings), keyEquivalent: "")
+        let settingsItem = NSMenuItem(title: L("menu.settings"), action: #selector(openSettings), keyEquivalent: "")
         settingsItem.target = self
 
-        let quitItem = NSMenuItem(title: "Quit", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "")
+        let quitItem = NSMenuItem(title: L("menu.quit"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "")
         quitItem.target = NSApp
 
         menu.addItem(hideItem)
@@ -76,8 +76,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     @objc private func openSettings() {
         if settingsWindow == nil {
-            let window = NSWindow(contentViewController: NSHostingController(rootView: SettingsView()))
-            window.title = "HideAll Settings"
+            let hosting = NSHostingController(rootView: SettingsView())
+            hosting.sizingOptions = []   // keep the size set below instead of SwiftUI's ideal size
+
+            let window = NSWindow(contentViewController: hosting)
+            window.title = L("settings.title")
+            window.styleMask = [.titled, .closable, .miniaturizable, .resizable]
+            window.setContentSize(NSSize(width: 480, height: 660))
+            window.contentMinSize = NSSize(width: 460, height: 520)
             window.isReleasedWhenClosed = false
             window.center()
             settingsWindow = window
@@ -94,6 +100,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func applyPreferences() {
         let prefs = Preferences.shared
+        statusItem?.button?.image = prefs.menuBarIcon.image
         HotKeyManager.shared.register(prefs.shortcut)
 
         if prefs.hotCornerEnabled {

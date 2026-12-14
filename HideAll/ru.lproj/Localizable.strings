@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Скрыть все окна";
+"menu.settings" = "Настройки";
+"menu.quit" = "Выйти";
+
+/* Settings window */
+
+"settings.title" = "Настройки HideAll";
+"settings.section.shortcut" = "Сочетание клавиш";
+"settings.section.icon" = "Значок в строке меню";
+"settings.section.hotCorner" = "Активный угол";
+"settings.section.sound" = "Звук";
+"settings.section.startup" = "Запуск";
+"settings.section.updates" = "Обновления";
+"settings.section.about" = "О программе";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Сочетание клавиш";
+"settings.shortcut.record" = "Запись…";
+"settings.shortcut.recording" = "Нажмите сочетание клавиш…";
+"settings.shortcut.clear" = "Очистить";
+"settings.shortcut.restore" = "Восстановить сочетание клавиш по умолчанию";
+"key.space" = "Пробел";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Значок";
+"icon.eyeSlash" = "Закрытый глаз";
+"icon.square" = "Квадрат";
+"icon.squareFill" = "Заполненный квадрат";
+"icon.circle" = "Круг";
+"icon.rectangle" = "Прямоугольник";
+"icon.window" = "Окно";
+"icon.moon" = "Луна";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Включить активный угол";
+"settings.hotCorner.corner" = "Угол";
+"settings.hotCorner.holdKey" = "Удерживать клавишу";
+"corner.topLeft" = "Сверху слева";
+"corner.topRight" = "Сверху справа";
+"corner.bottomLeft" = "Снизу слева";
+"corner.bottomRight" = "Снизу справа";
+"modifier.noKey" = "Без клавиши (только перемещение курсора)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Звук при скрытии";
+"settings.sound.preview" = "Прослушать";
+"sound.off" = "Выключено";
+"sound.pop" = "Хлопок";
+"sound.tink" = "Звон";
+"sound.ping" = "Пинг";
+"sound.bottle" = "Бутылка";
+"sound.morse" = "Азбука Морзе";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Запускать вместе с macOS";
+"settings.startup.requiresApproval" = "Чтобы завершить настройку, разрешите запуск HideAll в разделе «Системные настройки» > «Основные» > «Объекты входа».";
+"settings.startup.openLoginItems" = "Открыть объекты входа";
+"settings.startup.error" = "Не удалось изменить настройки входа в систему.";
+
+/* Updates */
+
+"settings.updates.check" = "Проверить наличие обновлений";
+"settings.updates.checking" = "Проверка…";
+"settings.updates.upToDate" = "У вас установлена последняя версия.";
+"settings.updates.available" = "Доступна версия %@.";
+"settings.updates.openPage" = "Открыть страницу релиза";
+"settings.updates.noReleases" = "Пока не опубликовано ни одной версии.";
+"settings.updates.failed" = "Не удалось проверить наличие обновлений. Проверьте подключение к интернету.";
+
+/* About */
+
+"settings.about.version" = "Версия %@ (сборка %@)";

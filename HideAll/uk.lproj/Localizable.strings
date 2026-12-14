@@ -1,0 +1,87 @@
+/* App */
+
+"app.tooltip" = "HideAll";
+
+/* Status item menu */
+
+"menu.hideAll" = "Приховати всі вікна";
+"menu.settings" = "Налаштування";
+"menu.quit" = "Вийти";
+
+/* Settings window */
+
+"settings.title" = "Налаштування HideAll";
+"settings.section.shortcut" = "Комбінація клавіш";
+"settings.section.icon" = "Іконка в рядку меню";
+"settings.section.hotCorner" = "Активний кут";
+"settings.section.sound" = "Звук";
+"settings.section.startup" = "Запуск";
+"settings.section.updates" = "Оновлення";
+"settings.section.about" = "Про програму";
+
+/* Keyboard shortcut */
+
+"settings.shortcut.label" = "Комбінація клавіш";
+"settings.shortcut.record" = "Запис…";
+"settings.shortcut.recording" = "Натисніть комбінацію клавіш…";
+"settings.shortcut.clear" = "Очистити";
+"settings.shortcut.restore" = "Відновити комбінацію клавіш за замовчуванням";
+"key.space" = "Пробіл";
+
+/* Menu bar icon */
+
+"settings.icon.label" = "Іконка";
+"icon.eyeSlash" = "Заплющене око";
+"icon.square" = "Квадрат";
+"icon.squareFill" = "Заповнений квадрат";
+"icon.circle" = "Коло";
+"icon.rectangle" = "Прямокутник";
+"icon.window" = "Вікно";
+"icon.moon" = "Місяць";
+
+/* Hot corner */
+
+"settings.hotCorner.enable" = "Увімкнути активний кут";
+"settings.hotCorner.corner" = "Кут";
+"settings.hotCorner.holdKey" = "Утримувати клавішу";
+"corner.topLeft" = "Зверху ліворуч";
+"corner.topRight" = "Зверху праворуч";
+"corner.bottomLeft" = "Знизу ліворуч";
+"corner.bottomRight" = "Знизу праворуч";
+"modifier.noKey" = "Без клавіші (лише переміщення курсора)";
+"modifier.shift" = "Shift ⇧";
+"modifier.control" = "Control ⌃";
+"modifier.option" = "Option ⌥";
+"modifier.command" = "Command ⌘";
+
+/* Sound when hiding */
+
+"settings.sound.label" = "Звук під час приховування";
+"settings.sound.preview" = "Прослухати";
+"sound.off" = "Вимкнено";
+"sound.pop" = "Луск";
+"sound.tink" = "Дзвін";
+"sound.ping" = "Пінг";
+"sound.bottle" = "Пляшка";
+"sound.morse" = "Азбука Морзе";
+
+/* Startup */
+
+"settings.startup.openAtLogin" = "Запускати разом із macOS";
+"settings.startup.requiresApproval" = "Щоб завершити налаштування, дозвольте запуск HideAll у розділі «Системні параметри» > «Загальні» > «Об'єкти входу».";
+"settings.startup.openLoginItems" = "Відкрити об'єкти входу";
+"settings.startup.error" = "Не вдалося змінити налаштування входу в систему.";
+
+/* Updates */
+
+"settings.updates.check" = "Перевірити наявність оновлень";
+"settings.updates.checking" = "Перевірка…";
+"settings.updates.upToDate" = "У вас встановлена остання версія.";
+"settings.updates.available" = "Доступна версія %@.";
+"settings.updates.openPage" = "Відкрити сторінку випуску";
+"settings.updates.noReleases" = "Ще не опубліковано жодної версії.";
+"settings.updates.failed" = "Не вдалося перевірити наявність оновлень. Перевірте підключення до інтернету.";
+
+/* About */
+
+"settings.about.version" = "Версія %@ (збірка %@)";
